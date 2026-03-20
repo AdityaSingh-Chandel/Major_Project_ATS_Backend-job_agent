@@ -1,0 +1,95 @@
+{
+    "timestamp": 1773935384.9316795,
+    "jobs": [
+        {
+            "title": "Software Engineer - Java - Intermediate",
+            "company": "Equifax",
+            "location": "Pune, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.equifax.com/en/jobs/j00175391/software-engineer-java-intermediate/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Equifax is seeking creative, high-energy and driven software engineers with hands-on development skills to work on a variety of meaningful projects. Our software engineering positions provide you the opportunity to join a team of talented engineers working with leading-edge technology. You are ideal..."
+        },
+        {
+            "title": "Senior Principal Software Engineer",
+            "company": "Lilly",
+            "location": "Hyderabad, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.lilly.com/us/en/job/R-102759/Senior-Principal-Software-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "At Lilly, we unite caring with discovery to make life better for people around the world. We are a global healthcare leader headquartered in Indianapolis, Indiana. Our employees around the world work to discover and bring life-changing medicines to those who need them, improve the understanding and ..."
+        },
+        {
+            "title": "Software Engineer- UI Developer",
+            "company": "Caterpillar",
+            "location": "Chennai, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.caterpillar.com/pt/empregos/r0000354460/software-engineer-ui-developer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Career Area: Technology, Digital and Data Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do \u2013 but also about each other. We are the makers, problem solvers, and future world builders who are..."
+        },
+        {
+            "title": "Sr. Software Engineer I",
+            "company": "UnitedHealth Group",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.unitedhealthgroup.com/job/bengaluru/sr-software-engineer-i/34088/92875661552?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, yo..."
+        },
+        {
+            "title": "Engineer Senior, Software",
+            "company": "FIS Global",
+            "location": "Pune, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0304935EXTERNAL/Engineer-Senior-Software?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Position Type : Full time Type Of Hire : Experienced (relevant combo of work and education) Education Desired : Bachelor of Computer Engineering What you will be doing: The primary function of this role is to design, develop, deploy and maintain agentic AI systems that can autonomously plan, reason ..."
+        },
+        {
+            "title": "Senior Software Engineer, Full Stack",
+            "company": "Procore",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.procore.com/jobs/senior-software-engineer-full-stack-bengaluru-karnataka-india-620465a1-ea8a-46fd-947e-0abd81e1e667?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Job Ad Please use the below format to describe your job: We're looking for Senior Software Engineer Full Stack to join Procore's Resource Planning Team within the Product & Technology Division. In this role, you will be instrumental in building and enhancing features, working on both the Node.js bac..."
+        },
+        {
+            "title": "Senior Java Fullstack Software Engineer",
+            "company": "JP Morgan Services India Pvt Ltd",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://apna.co/job/bengaluru/software-engineer-iii-java-fullstack-1437248548?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Software Engineer III- Java Fullstack We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorgan Chase within the Asset & Wealth Management, you serve as a seasoned member of an agile team to design and del..."
+        },
+        {
+            "title": "Software QA Engineer",
+            "company": "Cisco",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2002112EXTERNALENGLOBAL/Software-QA-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "Meet the Team: Our team specialises in delivering high-impact Proof of Concepts (PoCs) for AI-driven and massively scalable data-centre solutions. We work directly with customers to understand complex requirements and architectures, taking full ownership of system configuration and end-to-end PoC ex..."
+        },
+        {
+            "title": "Senior Software Engineer - Web Engineering - Payments 3P",
+            "company": "Uber",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://www.uber.com/global/zh/careers/list/156497/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "About the Role 3P or (third party integrations) are critical to Uber\u2019s broader company strategy, and Payments plays a central role in enabling it. In the 3P (third-party) integration landscape, Payments is one of the major building-blocks for a successful integration. Integration of Payments in 3P h..."
+        },
+        {
+            "title": "Software Engineer 3",
+            "company": "Adobe",
+            "location": "Bengaluru, IN",
+            "country": "India",
+            "experience": 0,
+            "apply_link": "https://careers.adobe.com/us/en/job/R165330/Software-Engineer-3?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+            "description": "JOB LEVEL P30 EMPLOYEE ROLE Individual Contributor Job Description The selected candidate will join the development engineering team as an individual contributor. The role involves developing new features, maintaining existing ones, and participating in all phases of the development lifecycle \u2014 from..."
+        }
+    ]
+}

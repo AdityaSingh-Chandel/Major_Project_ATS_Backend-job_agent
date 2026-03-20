@@ -1,0 +1,16 @@
+[
+    {
+        "user_id": "test_1",
+        "roles": [
+            "Backend Engineer",
+            "Software Engineer"
+        ],
+        "locations": [
+            "Bangalore",
+            "Hyderabad"
+        ],
+        "country": "India",
+        "experience": 2,
+        "email": "www.adityaapssingh@gmail.com"
+    }
+]

@@ -134,3 +134,16 @@ def final_ats_score(
     )
 
     return round(score, 2)
+
+
+class ATSScorer:
+
+    def score_resume_with_jd(self, resume_text, jd_text):
+        semantic = semantic_score(resume_text, jd_text)
+
+        # For now simple logic (can expand later)
+        score = semantic
+
+        missing_skills = []  # placeholder (we improve later)
+
+        return score, missing_skills
